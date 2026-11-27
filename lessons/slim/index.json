@@ -192,6 +192,11 @@
       "slim": "LP-10_07_01_slim.json"
     },
     {
+      "code": "LP-10_07_02",
+      "title": "Human Reproduction and Reproductive Health",
+      "slim": "LP-10_07_02_slim.json"
+    },
+    {
       "code": "Test",
       "title": "Test Lesson",
       "slim": "Test_slim.json"
