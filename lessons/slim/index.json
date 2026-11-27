@@ -182,6 +182,11 @@
       "slim": "LP-10_06_01_slim.json"
     },
     {
+      "code": "LP-10_06_02",
+      "title": "Coordination in Plants and Hormones in Animals",
+      "slim": "LP-10_06_02_slim.json"
+    },
+    {
       "code": "Test",
       "title": "Test Lesson",
       "slim": "Test_slim.json"
