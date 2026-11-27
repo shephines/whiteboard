@@ -197,6 +197,11 @@
       "slim": "LP-10_07_02_slim.json"
     },
     {
+      "code": "LP-10_08_01",
+      "title": "Heredity",
+      "slim": "LP-10_08_01_slim.json"
+    },
+    {
       "code": "Test",
       "title": "Test Lesson",
       "slim": "Test_slim.json"
