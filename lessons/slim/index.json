@@ -207,6 +207,16 @@
       "slim": "LP-10_09_01_slim.json"
     },
     {
+      "code": "LP-10_11_01",
+      "title": "Spherical Mirrors and Image Formation",
+      "slim": "LP-10_11_01_slim.json"
+    },
+    {
+      "code": "LP-10_11_02",
+      "title": "Mirror Formula and Magnification",
+      "slim": "LP-10_11_02_slim.json"
+    },
+    {
       "code": "Test",
       "title": "Test Lesson",
       "slim": "Test_slim.json"
