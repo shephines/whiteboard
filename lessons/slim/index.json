@@ -222,6 +222,11 @@
       "slim": "LP-10_11_03_slim.json"
     },
     {
+      "code": "LP-10_11_04",
+      "title": "Lenses: Ray Diagrams, Lens Formula and Power",
+      "slim": "LP-10_11_04_slim.json"
+    },
+    {
       "code": "Test",
       "title": "Test Lesson",
       "slim": "Test_slim.json"
