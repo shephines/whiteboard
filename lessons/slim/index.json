@@ -87,6 +87,16 @@
       "slim": "LP-09_06_01_slim.json"
     },
     {
+      "code": "LP-09_06_02",
+      "title": "Atomic Number, Mass Number and Electron Configuration",
+      "slim": "LP-09_06_02_slim.json"
+    },
+    {
+      "code": "LP-09_06_03",
+      "title": "Isotopes and Isobars",
+      "slim": "LP-09_06_03_slim.json"
+    },
+    {
       "code": "LP-10_01_01",
       "title": "Writing and Balancing Equations; Combination and Decomposition",
       "slim": "LP-10_01_01_slim.json"
