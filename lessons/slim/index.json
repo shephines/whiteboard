@@ -217,6 +217,11 @@
       "slim": "LP-10_11_02_slim.json"
     },
     {
+      "code": "LP-10_11_03",
+      "title": "Refraction and Refractive Index",
+      "slim": "LP-10_11_03_slim.json"
+    },
+    {
       "code": "Test",
       "title": "Test Lesson",
       "slim": "Test_slim.json"
