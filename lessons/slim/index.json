@@ -187,6 +187,11 @@
       "slim": "LP-10_06_02_slim.json"
     },
     {
+      "code": "LP-10_07_01",
+      "title": "Asexual Reproduction and Reproduction in Plants",
+      "slim": "LP-10_07_01_slim.json"
+    },
+    {
       "code": "Test",
       "title": "Test Lesson",
       "slim": "Test_slim.json"
