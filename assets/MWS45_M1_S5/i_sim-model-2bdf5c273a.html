@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Step multiplication machine</title>
+<style>
+:root{--bg:#FAFAF8;--fill:#F2F6FC;--ink:#2B4C8C;--l1:#8AB4F0;--l2:#6F93CF;--hi:#F5E1C8;--acc:#8B2E2E;--fade:#B9C6DE}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:Helvetica,Arial,Arimo,system-ui,sans-serif;overflow:hidden}
+.wrap{height:100%;display:flex;flex-direction:column;padding:2.2vh 2.6vw;gap:1.6vh}
+.top{display:flex;align-items:center;gap:1.4vw;flex-wrap:wrap}
+.q{display:flex;align-items:center;gap:.8vw;font-weight:700;font-size:min(6.2vh,4.4vw)}
+.q input{width:2.4em;font:inherit;color:var(--acc);text-align:center;border:2px solid var(--l1);border-radius:10px;background:#fff;padding:.05em 0}
+.q input.one{width:1.6em}
+.q input:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px var(--fill)}
+.btns{margin-left:auto;display:flex;gap:.7vw}
+button{font:inherit;font-weight:700;font-size:min(3vh,2.1vw);border-radius:10px;border:2px solid var(--ink);background:#fff;color:var(--ink);padding:.45em .9em;cursor:pointer}
+button.main{background:var(--ink);color:#fff}
+button:disabled{opacity:.35;cursor:default}
+.board{flex:1;display:grid;grid-template-columns:1fr;grid-template-rows:repeat(4,1fr);align-items:center;gap:.6vh;background:#fff;border:2px solid var(--fill);border-radius:14px;padding:2vh 2vw;min-height:0}
+.row{display:flex;align-items:center;gap:1.6vw;opacity:0;transform:translateY(6px);transition:all .25s}
+.row.on{opacity:1;transform:none}
+.tag{flex:0 0 auto;width:9.5em;font-size:min(3.2vh,2vw);font-weight:700;color:var(--l2);text-transform:uppercase;letter-spacing:.03em}
+.ex{font-weight:700;font-size:min(8vh,4.8vw);display:flex;align-items:center;gap:.25em;white-space:nowrap}
+.ex .a{color:var(--acc)} .ex .n{color:var(--ink)} .ex .f{color:var(--fade)}
+.ex .c{background:var(--hi);border:2px solid var(--acc);border-radius:50%;width:1.25em;height:1.25em;display:inline-grid;place-items:center}
+.ex small{font-size:.42em;font-weight:400;font-style:italic;color:var(--l2);margin-left:.6em;white-space:normal}
+svg.st{height:1em;width:.55em;overflow:visible}
+.msg{font-size:min(2.6vh,1.8vw);color:var(--acc);min-height:1.3em;font-style:italic}
+</style></head><body>
+<div class="wrap">
+  <div class="top">
+    <div class="q"><input id="a" class="two" inputmode="numeric" maxlength="2" aria-label="two-digit number" value="63">
+      <span>×</span><input id="b" class="one" inputmode="numeric" maxlength="1" aria-label="one-digit number" value="6"></div>
+    <div class="btns">
+      <button id="back" title="Back one step">◀ Back</button>
+      <button id="next" class="main" title="Show the next step">Next step ▶</button>
+      <button id="rnd" title="A new question">New</button>
+    </div>
+  </div>
+  <div class="msg" id="msg"></div>
+  <div class="board" id="board"></div>
+</div>
+<script>
+var S={a:63,b:6,step:0};
+var STEP='<svg class="st" viewBox="0 0 22 50"><path d="M3,2 L3,26 L19,26 L19,48" fill="none" stroke="#8B2E2E" stroke-width="4"/></svg>';
+var $=function(id){return document.getElementById(id)};
+function digitsOnly(el,max){var v=el.value.replace(/[^0-9]/g,"").slice(0,max);if(v!==el.value)el.value=v;return v;}
+function valid(){return S.a>=10&&S.a<=99&&S.b>=2&&S.b<=9;}
+function rows(){
+  var t=Math.floor(S.a/10),o=S.a%10,b=S.b,L=t*b,R=o*b,Rs=(R<10?"0":"")+R,Ls=String(L);
+  var mid=+Ls.slice(-1)+ +Rs[0],ans=S.a*b,out=[];
+  out.push(['Split the digits','<span class="a">'+t+'</span><span class="n">× '+b+'</span>'+STEP+'<span class="n">'+o+' × '+b+'</span>']);
+  var rx=R<10?'<span class="a">0</span><span class="n">'+R+'</span><small>'+R+' has one digit, so write it as '+Rs+'</small>':'<span class="n">'+Rs+'</span>';
+  out.push(['Multiply each','<span class="n">'+Ls+'</span>'+STEP+rx]);
+  var lA=Ls.length>1?'<span class="n">'+Ls.slice(0,-1)+'</span>':'';
+  var c='<span>'+lA+'<span class="c">'+Ls.slice(-1)+'</span></span>'+STEP+'<span><span class="c">'+Rs[0]+'</span><span class="n">'+Rs[1]+'</span></span>';
+  var addTxt=mid<10?'<small>'+Ls.slice(-1)+' + '+Rs[0]+' = '+mid+'</small>':'<small>'+Ls.slice(-1)+' + '+Rs[0]+' = '+mid+' (two digits!) so '+L+' + '+Rs[0]+' = '+(L+ +Rs[0])+'</small>';
+  out.push(['Add next to the step',c+addTxt]);
+  var bd=mid<10?'Bring down '+Ls.slice(0,-1).replace(/^$/,'nothing')+' and '+Rs[1]+'. ':(L+ +Rs[0])+', then bring down '+Rs[1]+'. ';
+  out.push(['Bring down & answer','<span class="a">'+ans+'</span><small>'+bd+'Check: '+(t*10)+' × '+b+' + '+o+' × '+b+' = '+(t*10*b)+' + '+R+' = '+ans+'</small>']);
+  return out;
+}
+function render(){
+  if(document.activeElement!==$("a"))$("a").value=S.a||"";
+  if(document.activeElement!==$("b"))$("b").value=S.b||"";
+  var ok=valid();
+  $("msg").textContent=ok?(S.step===0?"Press Next step to start.":""):"Type a 2-digit number and a 1-digit number (2 to 9).";
+  var html="";
+  if(ok){rows().forEach(function(r,i){html+='<div class="row'+(i<S.step?' on':'')+'"><div class="tag">'+(i+1)+'. '+r[0]+'</div><div class="ex">'+r[1]+'</div></div>';});}
+  $("board").innerHTML=html;
+  requestAnimationFrame(function(){});
+  $("back").disabled=!ok||S.step<=0; $("next").disabled=!ok||S.step>=4;
+}
+function setA(){var v=digitsOnly($("a"),2);S.a=v?+v:0;S.step=0;render();}
+function setB(){var v=digitsOnly($("b"),1);S.b=v?+v:0;S.step=0;render();}
+$("a").addEventListener("input",setA);$("b").addEventListener("input",setB);
+$("next").onclick=function(){if(S.step<4){S.step++;render();}};
+$("back").onclick=function(){if(S.step>0){S.step--;render();}};
+$("rnd").onclick=function(){S.a=11+Math.floor(Math.random()*89);S.b=2+Math.floor(Math.random()*8);S.step=0;render();};
+window.addEventListener("message",function(e){var d=e.data||{};
+  if(d.type==="getState"){parent.postMessage({type:"state",data:{a:S.a,b:S.b,step:S.step}},"*");}
+  else if(d.type==="setState"&&d.data){var x=d.data;
+    if(x.a!==S.a||x.b!==S.b||x.step!==S.step){S.a=+x.a||0;S.b=+x.b||0;S.step=Math.max(0,Math.min(4,+x.step||0));render();}}
+});
+render();
+</script></body></html>
