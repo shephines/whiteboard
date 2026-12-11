@@ -1,0 +1,245 @@
+{
+  "slimBase": "https://shephines.github.io/whiteboard/lessons/slim",
+  "lessons": [
+    {
+      "code": "How_Is_Science_Done",
+      "title": "How Is Science Done?",
+      "slim": "How_Is_Science_Done_slim.json"
+    },
+    {
+      "code": "LP-09_01_01",
+      "title": "Distance, Displacement, Speed and Velocity",
+      "slim": "LP-09_01_01_slim.json"
+    },
+    {
+      "code": "LP-09_01_02",
+      "title": "Acceleration and Motion Graphs",
+      "slim": "LP-09_01_02_slim.json"
+    },
+    {
+      "code": "LP-09_01_03",
+      "title": "Equations of Motion",
+      "slim": "LP-09_01_03_slim.json"
+    },
+    {
+      "code": "LP-09_01_04",
+      "title": "Uniform Circular Motion",
+      "slim": "LP-09_01_04_slim.json"
+    },
+    {
+      "code": "LP-09_02_01",
+      "title": "Forces, Friction and Newton's First Law",
+      "slim": "LP-09_02_01_slim.json"
+    },
+    {
+      "code": "LP-09_02_02",
+      "title": "Newton's Second Law",
+      "slim": "LP-09_02_02_slim.json"
+    },
+    {
+      "code": "LP-09_02_03",
+      "title": "Newton's Third Law",
+      "slim": "LP-09_02_03_slim.json"
+    },
+    {
+      "code": "LP-09_03_01",
+      "title": "Work and Kinetic Energy",
+      "slim": "LP-09_03_01_slim.json"
+    },
+    {
+      "code": "LP-09_03_02",
+      "title": "Potential Energy, Conservation of Energy and Power",
+      "slim": "LP-09_03_02_slim.json"
+    },
+    {
+      "code": "LP-09_03_03",
+      "title": "Simple Machines",
+      "slim": "LP-09_03_03_slim.json"
+    },
+    {
+      "code": "LP-09_04_01",
+      "title": "Sound as a Longitudinal Wave",
+      "slim": "LP-09_04_01_slim.json"
+    },
+    {
+      "code": "LP-09_04_02",
+      "title": "Characteristics of Sound, Echo and Ultrasound",
+      "slim": "LP-09_04_02_slim.json"
+    },
+    {
+      "code": "LP-09_05_01",
+      "title": "Types of Mixtures",
+      "slim": "LP-09_05_01_slim.json"
+    },
+    {
+      "code": "LP-09_05_02",
+      "title": "Concentration and Solubility",
+      "slim": "LP-09_05_02_slim.json"
+    },
+    {
+      "code": "LP-09_05_03",
+      "title": "Separation Techniques",
+      "slim": "LP-09_05_03_slim.json"
+    },
+    {
+      "code": "LP-09_06_01",
+      "title": "Atomic Models",
+      "slim": "LP-09_06_01_slim.json"
+    },
+    {
+      "code": "LP-09_06_02",
+      "title": "Atomic Number, Mass Number and Electron Configuration",
+      "slim": "LP-09_06_02_slim.json"
+    },
+    {
+      "code": "LP-09_06_03",
+      "title": "Isotopes and Isobars",
+      "slim": "LP-09_06_03_slim.json"
+    },
+    {
+      "code": "LP-09_07_01",
+      "title": "Laws of Chemical Combination",
+      "slim": "LP-09_07_01_slim.json"
+    },
+    {
+      "code": "LP-09_07_02",
+      "title": "Bonding and Chemical Formulae",
+      "slim": "LP-09_07_02_slim.json"
+    },
+    {
+      "code": "LP-09_07_03",
+      "title": "Molecular Mass and Formula Unit Mass",
+      "slim": "LP-09_07_03_slim.json"
+    },
+    {
+      "code": "LP-10_01_01",
+      "title": "Writing and Balancing Equations; Combination and Decomposition",
+      "slim": "LP-10_01_01_slim.json"
+    },
+    {
+      "code": "LP-10_01_02",
+      "title": "Displacement, Double Displacement and Redox Reactions",
+      "slim": "LP-10_01_02_slim.json"
+    },
+    {
+      "code": "LP-10_02_01",
+      "title": "Acids, Bases and Their Reactions",
+      "slim": "LP-10_02_01_slim.json"
+    },
+    {
+      "code": "LP-10_02_02",
+      "title": "pH and Its Importance",
+      "slim": "LP-10_02_02_slim.json"
+    },
+    {
+      "code": "LP-10_02_03",
+      "title": "Salts and Their Uses",
+      "slim": "LP-10_02_03_slim.json"
+    },
+    {
+      "code": "LP-10_03_01",
+      "title": "Properties and the Reactivity Series",
+      "slim": "LP-10_03_01_slim.json"
+    },
+    {
+      "code": "LP-10_03_02",
+      "title": "Ionic Compounds, Extraction and Corrosion",
+      "slim": "LP-10_03_02_slim.json"
+    },
+    {
+      "code": "LP-10_04_01",
+      "title": "Covalent Bonding and the Versatile Carbon",
+      "slim": "LP-10_04_01_slim.json"
+    },
+    {
+      "code": "LP-10_04_02",
+      "title": "Hydrocarbons, Functional Groups and Naming",
+      "slim": "LP-10_04_02_slim.json"
+    },
+    {
+      "code": "LP-10_04_03",
+      "title": "Reactions, Ethanol, Ethanoic Acid and Soaps",
+      "slim": "LP-10_04_03_slim.json"
+    },
+    {
+      "code": "LP-10_05_01",
+      "title": "Nutrition",
+      "slim": "LP-10_05_01_slim.json"
+    },
+    {
+      "code": "LP-10_05_02",
+      "title": "Respiration",
+      "slim": "LP-10_05_02_slim.json"
+    },
+    {
+      "code": "LP-10_05_03",
+      "title": "Transportation",
+      "slim": "LP-10_05_03_slim.json"
+    },
+    {
+      "code": "LP-10_05_04",
+      "title": "Excretion",
+      "slim": "LP-10_05_04_slim.json"
+    },
+    {
+      "code": "LP-10_06_01",
+      "title": "The Nervous System",
+      "slim": "LP-10_06_01_slim.json"
+    },
+    {
+      "code": "LP-10_06_02",
+      "title": "Coordination in Plants and Hormones in Animals",
+      "slim": "LP-10_06_02_slim.json"
+    },
+    {
+      "code": "LP-10_07_01",
+      "title": "Asexual Reproduction and Reproduction in Plants",
+      "slim": "LP-10_07_01_slim.json"
+    },
+    {
+      "code": "LP-10_07_02",
+      "title": "Human Reproduction and Reproductive Health",
+      "slim": "LP-10_07_02_slim.json"
+    },
+    {
+      "code": "LP-10_08_01",
+      "title": "Heredity",
+      "slim": "LP-10_08_01_slim.json"
+    },
+    {
+      "code": "LP-10_09_01",
+      "title": "Our Environment",
+      "slim": "LP-10_09_01_slim.json"
+    },
+    {
+      "code": "LP-10_11_01",
+      "title": "Spherical Mirrors and Image Formation",
+      "slim": "LP-10_11_01_slim.json"
+    },
+    {
+      "code": "LP-10_11_02",
+      "title": "Mirror Formula and Magnification",
+      "slim": "LP-10_11_02_slim.json"
+    },
+    {
+      "code": "LP-10_11_03",
+      "title": "Refraction and Refractive Index",
+      "slim": "LP-10_11_03_slim.json"
+    },
+    {
+      "code": "LP-10_11_04",
+      "title": "Lenses: Ray Diagrams, Lens Formula and Power",
+      "slim": "LP-10_11_04_slim.json"
+    },
+    {
+      "code": "MWS45_M1_S5",
+      "title": "Step Multiplication (2D × 1D)",
+      "slim": "MWS45_M1_S5_slim.json"
+    },
+    {
+      "code": "Test",
+      "title": "Test Lesson",
+      "slim": "Test_slim.json"
+    }
+  ]
+}
