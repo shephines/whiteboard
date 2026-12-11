@@ -232,11 +232,6 @@
       "slim": "LP-10_11_04_slim.json"
     },
     {
-      "code": "MWS45_M1_S5",
-      "title": "Step Multiplication (2D × 1D)",
-      "slim": "MWS45_M1_S5_slim.json"
-    },
-    {
       "code": "Test",
       "title": "Test Lesson",
       "slim": "Test_slim.json"
